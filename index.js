@@ -33,7 +33,7 @@ const files = [
 ]
 files.forEach((file =>{
     file.music.forEach((song)=>{
-        fs.writeFileSync(song+ ".mp3", "", function(err){
+        fs.writeFile(song+ ".mp3", "", function(err){
         if(err){
             console.log("Gagal")
         } else{
