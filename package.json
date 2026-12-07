@@ -1,24 +1,29 @@
 {
-  "name": "minitask",
+  "name": "node-1",
   "version": "1.0.0",
-  "description": "Mini task program generate file musik",
+  "description": "program music",
   "keywords": [
     "music",
-    "file"
+    "program"
   ],
-  "homepage": "https://github.com/ILHAM-gif99/koda-b11-node1#readme",
-  "bugs": {
-    "url": "https://github.com/ILHAM-gif99/koda-b11-node1/issues"
-  },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ILHAM-gif99/koda-b11-node1.git"
+    "url": "https://github.com/ILHAM-gif99/koda-b11-node1/blob/main/index.js"
   },
   "license": "MIT",
   "author": "ilham",
-  "type": "commonjs",
+  "type": "module",
   "main": "index.js",
+  
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "npm index.js",
+    "lint": "eslint index.js",
+    "lint-fix": "eslint index.js --fix"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.16.0",
+    "globals": "^17.15.0"
   }
 }

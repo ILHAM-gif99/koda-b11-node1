@@ -1,4 +1,4 @@
-const fs = require("node:fs")
+const fs = require("node:fs");
 const files = [
     {
         artist : "Hindia",
@@ -30,15 +30,15 @@ const files = [
             "Bersenja Gurau"
         ]
     }
-]
+];
 files.forEach((file =>{
     file.music.forEach((song)=>{
-        fs.writeFile(file.artist+"-"+song+ ".mp3", "", function(err){
-        if(err){
-            console.log("Gagal")
+        fs.writeFile(file.artist+"-"+song+ ".mp3", "", function(err) {
+        if(err) {
+            console.log("Gagal");
         } else{
-            console.log("Berhasil membuat file")
+            console.log("Berhasil membuat file");
         }
-    })  
-    })
-}))
+    });  
+    });
+}));
