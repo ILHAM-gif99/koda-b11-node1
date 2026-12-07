@@ -1,0 +1,24 @@
+{
+  "name": "minitask",
+  "version": "1.0.0",
+  "description": "Mini task program generate file musik",
+  "keywords": [
+    "music",
+    "file"
+  ],
+  "homepage": "https://github.com/ILHAM-gif99/koda-b11-node1#readme",
+  "bugs": {
+    "url": "https://github.com/ILHAM-gif99/koda-b11-node1/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ILHAM-gif99/koda-b11-node1.git"
+  },
+  "license": "MIT",
+  "author": "ilham",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
