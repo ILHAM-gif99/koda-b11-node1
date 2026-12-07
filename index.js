@@ -3,37 +3,37 @@ const files = [
     {
         artist : "Hindia",
         music : [
-            "Hindia-Rumah ke Rumah",
-            "Hindia-Evaluasi",
-            "Hindia-Cincin",
-            "Hindia-Kita Ke Sana",
-            "Hindia-Everything U Are"
+            "Rumah ke Rumah",
+            "Evaluasi",
+            "Cincin",
+            "Kita Ke Sana",
+            "Everything U Are"
         ]
     },
     {
         artist : "Wali",
         music : [
-            "Wali-Yank",
-            "Wali-Nenekku Pahlawanku",
-            "Wali-Cari Jodoh",
-            "Wali-Baik-Baik Sayang",
-            "Wali-Aku Bukan Bang Toyib"
+            "Yank",
+            "Nenekku Pahlawanku",
+            "Cari Jodoh",
+            "Baik-Baik Sayang",
+            "Aku Bukan Bang Toyib"
         ]
     },
     {
         artist : "Raim Laode",
         music : [
-            "Raim Laode - Komang",
-            "Raim Laode - Lesung Pipi",
-            "Raim Laode - Iqro' ",
-            "Raim Laode - Dunia yang nanti",
-            "Raim Laode - Bersenja Gurau"
+            "Komang",
+            "Lesung Pipi",
+            "Iqro' ",
+            "Dunia yang nanti",
+            "Bersenja Gurau"
         ]
     }
 ]
 files.forEach((file =>{
     file.music.forEach((song)=>{
-        fs.writeFile(song+ ".mp3", "", function(err){
+        fs.writeFile(file.artist+"-"+song+ ".mp3", "", function(err){
         if(err){
             console.log("Gagal")
         } else{
