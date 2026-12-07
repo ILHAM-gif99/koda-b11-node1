@@ -1,16 +1,4 @@
 const fs = require("node:fs")
-
-// fs.writeFile([
-//     "Hindia-Rumah ke Rumah.mp3",
-//     "Hindia-Evaluasi.mp3",
-//     "Hindia-Cincin.mp3",
-//     "Hindia-Kita Ke Sana.mp3",
-//     "Hindia-Everything U Are.mp3",
-// ], "halo", function(err){
-//     console.log(err)
-// })
-
-
 const files = [
     {
         artist : "Hindia",
